@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Países</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>Administración de Países</h1>
+
+<hr>
+
+<h2>Listado de países</h2>
+
+<label>
+
+  Registros por página
+
+  <select id="limite">
+    <option value="5">5</option>
+    <option value="10">10</option>
+    <option value="20">20</option>
+  </select>
+
+</label>
+
+<button id="listar">
+  Obtener Países
+</button>
+
+<button id="siguiente">
+  Siguiente
+</button>
+
+<table>
+
+  <thead>
+
+  <tr>
+    <th>Nombre</th>
+    <th>Continente</th>
+    <th>Población</th>
+    <th>PIB 2019</th>
+    <th>PIB 2020</th>
+  </tr>
+
+  </thead>
+
+  <tbody id="tabla">
+
+  </tbody>
+
+</table>
+
+<hr>
+
+<h2>Agregar país</h2>
+
+<form id="formAgregar">
+
+  <input
+          type="text"
+          id="nombre"
+          placeholder="Nombre"
+          required>
+
+  <input
+          type="text"
+          id="continente"
+          placeholder="Continente"
+          required>
+
+  <input
+          type="number"
+          id="poblacion"
+          placeholder="Población"
+          required>
+
+  <input
+          type="number"
+          id="pib2019"
+          placeholder="PIB 2019"
+          required>
+
+  <input
+          type="number"
+          id="pib2020"
+          placeholder="PIB 2020"
+          required>
+
+  <button>
+    Agregar
+  </button>
+
+</form>
+
+<hr>
+
+<h2>Eliminar país</h2>
+
+<form id="formEliminar">
+
+  <input
+          type="text"
+          id="nombreEliminar"
+          placeholder="Nombre del país">
+
+  <button>
+    Eliminar
+  </button>
+
+</form>
+
+<hr>
+
+<h2>Mensajes</h2>
+
+<div id="mensaje"></div>
+
+<script src="/js/app.js"></script>
+
+</body>
+</html>
